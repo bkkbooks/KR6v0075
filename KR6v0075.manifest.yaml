@@ -1,0 +1,193 @@
+canonical_identifier: bkk:krp/KR6v0075/v1
+canonical_location: https://kanripo.org/bkk/KR6v0075/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說消災延壽藥師灌頂章句儀
+  identifiers:
+    alt_id:
+    - W07n0062
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW07/ZW07n0062.xml
+    old_id: ZW07n0062
+  edition:
+    short: bkk
+editions:
+- short: 藏外
+  label: 藏外
+  source_xml_id: wit.orig
+- short: ZW
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0075_000.yaml, hash: 'sha256:9ee092493e2ec5cfab8dc4a4f415c0ef1becc525972ae1378fb2db5eeb8845e2'}
+  - {seq: 1, filename: KR6v0075_001.yaml, hash: 'sha256:e18bd12671b1b11f56bc787968bd347cd9fde9d55e268ee5d1a5ef4630ff0d7f'}
+  - {seq: 2, filename: KR6v0075_002.yaml, hash: 'sha256:30f9413fc409a5e5ec646472be9425f5b5111bad322ef5d7a44224e59608d9f5'}
+  - {seq: 3, filename: KR6v0075_003.yaml, hash: 'sha256:65b5f07163a0b043b816ecc7bef1cb1ef2e735ce0407fa0501544a52a89f2164'}
+  - {seq: 4, filename: KR6v0075_004.yaml, hash: 'sha256:75416182a3d4b0093a288c4ede80682bf61cdc22ddb4c65ab1d10528c77f7466'}
+  - {seq: 5, filename: KR6v0075_005.yaml, hash: 'sha256:99da2e9be7e923f0ab6e7b65e3b8387aecab7083329e8e4bc1dc6c249c781da7'}
+  - {seq: 6, filename: KR6v0075_006.yaml, hash: 'sha256:6e86222124fb46d918c34f7ae16fc26ddfc83406f9c4d3424fa2602dcb155b00'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0075_000.markers.yaml, hash: 'sha256:5a534a09208c0039f99e335d983730cc03a8af5bc530f0ce4eea54811b446373'}
+  - {seq: 1, role: markers, filename: assets/KR6v0075_001.markers.yaml, hash: 'sha256:2a467d45cb74373da37a133ff44e2a9b2d843b3d60e9c025d5914cb01ee6287c'}
+  - {seq: 2, role: markers, filename: assets/KR6v0075_002.markers.yaml, hash: 'sha256:97da00e9fbe3757249759a4e3fa0faa7492a6c3a065dfaa8bfe340ef853ba1b5'}
+  - {seq: 3, role: markers, filename: assets/KR6v0075_003.markers.yaml, hash: 'sha256:c929f4e41e671d35a9aa6e945fa131a845fb8fcf9023c2f0bbf0b9b02fdfd84a'}
+  - {seq: 4, role: markers, filename: assets/KR6v0075_004.markers.yaml, hash: 'sha256:12d84e55d074a4c8a58859c6f3bc708bdb70ff87de34e3099e233e3133212a3f'}
+  - {seq: 5, role: markers, filename: assets/KR6v0075_005.markers.yaml, hash: 'sha256:956bbb103b0acfad7724c9ba393c75d7be56253797aa522589c0320d5d440f07'}
+  - {seq: 6, role: markers, filename: assets/KR6v0075_006.markers.yaml, hash: 'sha256:bf68863df077a4f87655c084d85007d98e77a19f254b628f9a9894bd23481bee'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0075_ZW_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 題解
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0075_ZW_000-mulu-2
+    span:
+    - front
+    - 564
+    - 564
+  label: 錄文
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0075_ZW_000-mulu-3
+    span:
+    - front
+    - 566
+    - 566
+  label: 藥師道場解經頌文灌頂章句教誡儀文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0075_ZW_001-juan-start
+    span:
+    - body
+    - 0
+    - 4273
+  label: 藥師道場解經頌文灌頂章句教誡儀文
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0075_ZW_001-mulu-1
+    span:
+    - body
+    - 4273
+    - 4273
+  label: 佛說消災延壽藥師灌頂章句一時儀文
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0075_ZW_002-juan-start
+    span:
+    - body
+    - 0
+    - 3819
+  label: 佛說消災延壽藥師灌頂章句一時儀文
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0075_ZW_002-mulu-1
+    span:
+    - body
+    - 3819
+    - 3819
+  label: 佛說藥師二時科儀文
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0075_ZW_003-juan-start
+    span:
+    - body
+    - 0
+    - 3697
+  label: 佛說藥師二時科儀文
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0075_ZW_003-mulu-1
+    span:
+    - body
+    - 3697
+    - 3697
+  label: 佛說藥師三時儀文
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0075_ZW_004-juan-start
+    span:
+    - body
+    - 0
+    - 6984
+  label: 佛說藥師三時儀文
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0075_ZW_004-mulu-1
+    span:
+    - body
+    - 6984
+    - 6984
+  label: 藥師灌頂章句拔苦過罪生死得度綱目
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0075_ZW_005-juan-start
+    span:
+    - body
+    - 0
+    - 2975
+  label: 藥師灌頂章句拔苦過罪生死得度綱目
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0075_ZW_005-mulu-1
+    span:
+    - body
+    - 2975
+    - 2975
+  label: 佛說藥師三時密咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0075_ZW_006-juan-start
+    span:
+    - body
+    - 0
+    - 4596
+  label: 佛說藥師三時密咒
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0075_ZW_006-mulu-1
+    span:
+    - body
+    - 3360
+    - 3360
+  label: 附：放生儀文
+  type: mulu
+  level: 1
+hash: sha256:5e09973d2282187bdbf2aba3ba3f9796ec1f1f37df8f7d23e37de9e7ceb9305b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
