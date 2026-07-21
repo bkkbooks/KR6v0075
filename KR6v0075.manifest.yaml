@@ -21,7 +21,7 @@ editions:
 - short: ZW
 assets:
   parts:
-  - {seq: 0, filename: KR6v0075_000.yaml, hash: 'sha256:16a77fbc70da7f67dbb3485ed83ddb678a00517843e38f5f2a8fd5c10d6d02c6'}
+  - {seq: 0, filename: KR6v0075_000.yaml, hash: 'sha256:8d2cbd7b4d24cbc5afcc18e83f1faebef15c8fdb006cb3e5bcddfdf8687a456c'}
   - {seq: 1, filename: KR6v0075_001.yaml, hash: 'sha256:03117f058823436ac95b2f547c9e0f9d52fb509b3dd1a01addf5cf6ed457fb8d'}
   - {seq: 2, filename: KR6v0075_002.yaml, hash: 'sha256:137d98cc56c6c27b153f96dcc37bfd1a04f768bcae0eaf89583c69781a60a6f3'}
   - {seq: 3, filename: KR6v0075_003.yaml, hash: 'sha256:6f186b83c899617a353df3716d06e71679125a93a651d711f68097ac2216c962'}
@@ -29,7 +29,7 @@ assets:
   - {seq: 5, filename: KR6v0075_005.yaml, hash: 'sha256:fc462aeb2513c9e13c4bcbd56430d99bf8f26d4d64d8ce086d0b1d46265fc8a8'}
   - {seq: 6, filename: KR6v0075_006.yaml, hash: 'sha256:5c0f20bd6df415654f1d8c0e0fca968397659ed0d2fdaa15408ca88337ac933f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0075_000.markers.yaml, hash: 'sha256:9489bdcce78cc3633d5b26f161e6ff76c9fb61d78ed427758c3bc975db3c43aa'}
+  - {seq: 0, role: markers, filename: assets/KR6v0075_000.markers.yaml, hash: 'sha256:cbf48af5adecd16569d3357f37527c75af1ea1c8f4f58de92819e8a0b4b67353'}
   - {seq: 1, role: markers, filename: assets/KR6v0075_001.markers.yaml, hash: 'sha256:e59f9f2d3111f0c38f087254bbd42759ec799583cb119011a3542cc5632ef317'}
   - {seq: 2, role: markers, filename: assets/KR6v0075_002.markers.yaml, hash: 'sha256:140453e1ac8e9defe6d6e06aa5b9670adcab5d38c8e642f2aae0363a39d147c3'}
   - {seq: 3, role: markers, filename: assets/KR6v0075_003.markers.yaml, hash: 'sha256:d88107c4bc72cb81f1262497a374d24e25e23c6d5cadd6772f5b6f0eceab5d9b'}
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0075_ZW_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 題解
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0075_ZW_000-mulu-2
     span:
-    - front
+    - body
     - 564
     - 564
   label: 錄文
@@ -61,7 +61,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0075_ZW_000-mulu-3
     span:
-    - front
+    - body
     - 566
     - 566
   label: 藥師道場解經頌文灌頂章句教誡儀文
@@ -187,7 +187,7 @@ table_of_contents:
   label: 附：放生儀文
   type: mulu
   level: 1
-hash: sha256:d54a1962a7d5690f6b325688ad7e0fa2c945490888628d8cbdd0a4a8f8e4c2e9
+hash: sha256:1d6de2234ed2bedf80c26ddc16736ca402bae2419d8cf2ea1659d867cbcd7e6d
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
